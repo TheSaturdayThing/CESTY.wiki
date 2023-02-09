@@ -21,3 +21,5 @@ Things to consider for the future:
 * Can an RPi camera be used instead of a USB webcam
 * Would a RPi display module be useful?
 * Does the RPi chipset require any additional cooling in order to meet performance requirements?
+
+[Next: Setup Linux](https://github.com/TheSaturdayThing/CESTY/wiki/P2:-Set-up-Linux)
