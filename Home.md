@@ -1,3 +1,3 @@
 # Welcome to the CESTY Wiki!  
-See the page menu to get started.  
+See the '**Pages**' menubar to get started.  
 Happy reading!!
