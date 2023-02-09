@@ -6,6 +6,7 @@ A 64-bit version of Raspian is available as of 2022, but is missing some feature
 The turnkey solution for writing the OS image to the microSD card uses the '**Raspberry Pi Imager**' app.  
 * Download Imager
 * (more steps to come)
+* Install TrueType fonts used by applications.
 
 Futures:
 * Alternative installation method that does not use the RPi imager
