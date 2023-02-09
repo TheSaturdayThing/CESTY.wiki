@@ -11,3 +11,5 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
 Futures:
 * Alternative installation method that does not use the RPi imager
 * Use another variant of Linux (i.e. Ubuntu)
+
+[Next: Configure Python](https://github.com/TheSaturdayThing/CESTY/wiki/P3:-Configure-Python)
