@@ -10,3 +10,4 @@ This should not be an issue, but it is a best practice to set up a Python Virtua
 Futures:
 * Upgrade Python Virtual Environment to latest version
 
+[Next: Install Jupyter Notebook](https://github.com/TheSaturdayThing/CESTY/wiki/P4:-Install-Jupyter-Notebook)
