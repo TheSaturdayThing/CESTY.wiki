@@ -15,10 +15,10 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
     * Set locale settings for timezone and keyboard layout
   * Choose SD card
   * Write and verify SD card
-  * Eject SD card and install in the Raspberry Pi
+  * Eject SD card from your computer and install it into the unpowered Raspberry Pi
   * Power on the RPi
     
-Once the system has powered up to the desktop screen, and is on the WiFi network, open a command line terminal
+Once the system has powered up to the desktop screen and is on the WiFi network, open a command line terminal
 * (need more details)
 * Enable VNC access
 * Update the OS
