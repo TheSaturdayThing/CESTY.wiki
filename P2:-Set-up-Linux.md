@@ -4,8 +4,8 @@ This can still make use of system memory greater than 4 GB, though individual ap
 A 64-bit version of Raspian is available as of 2022, but is missing some features of the 32-bit OS.
 
 The turnkey solution for writing the OS image to the microSD card uses the '**Raspberry Pi Imager**' app.  
-* Download and install the [Raspberry Pi Imager](http://rptl.io/imager) (available for Windows/macOS/Unbuntu) on your computer.  
-  * Insert the SD card
+* Download, install, and run the [Raspberry Pi Imager](http://rptl.io/imager) (available for Windows/macOS/Unbuntu) on your computer.  
+  * Insert a blank SD card
   * Choose Operating System (default is Raspberry Pi OS (32-bit) with desktop)
   * Preconfigure the OS
     * Set Hostname (choose a name that will be easily recognized on the network, e.g. 'rpi4-cesty')
@@ -19,13 +19,15 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
   * Power on the RPi
     
 Once the system has powered up to the desktop screen, and is on the WiFi network, open a command line terminal
+* (need more details)
 * Enable VNC access
 * Update the OS
 * Install TrueType fonts used by other applications.
 
 Futures:
 * Alternative installation method that does not use the RPi imager
-* Use another OS variant (e.g. Raspian 64-bit, Ubuntu)
-* Document install process to follow if no KVM is available
+* Use another OS variant (e.g. Raspian 64-bit, Ubuntu, server without desktop)
+* Document install headless process to follow if no KVM is available
+* Document how to image a used SD card  
 
 [Next: Configure Python](https://github.com/TheSaturdayThing/CESTY/wiki/P3:-Configure-Python)
