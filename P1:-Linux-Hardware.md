@@ -25,4 +25,6 @@ Future:
 * Would a RPi MIPI DSI display port module be useful?
 * Does the RPi chipset require any additional cooling in order to meet performance requirements?
 
+Once you have setup your RPi with power/monitor/keyboard/mouse, you can proceed to the next step.  
+
 [Next: Setup Linux](https://github.com/TheSaturdayThing/CESTY/wiki/P2:-Set-up-Linux)
