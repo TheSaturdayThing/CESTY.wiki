@@ -13,7 +13,7 @@ Hardware required:
 * USB mouse
 * USB webcam
 
-![RPi-4B](https://assets.raspberrypi.com/static/raspberry-pi-4-labelled-f5e5dcdf6a34223235f83261fa42d1e8.png)
+![RPi-4B](https://github.com/TheSaturdayThing/CESTY/blob/main/images/screenshots/raspberry-pi-4-labelled.png)
 
 
 Future:
