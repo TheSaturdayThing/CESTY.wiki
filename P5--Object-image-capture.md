@@ -1,6 +1,6 @@
-Here is an example from GitHub that uses the RPi camera module rather than a webcam:
+Here is an example from GitHub that uses the RPi camera module rather than a webcam to detect motion and capture an image:
 
-https://github.com/pageauc/pi-motion-lite/blob/master/pi-motion-lite_2.py
+https://github.com/pageauc/pi-motion-lite
 
 ```
 # This script implements a motion capture surveillance cam for raspery pi using picam.  
@@ -12,3 +12,9 @@ https://github.com/pageauc/pi-motion-lite/blob/master/pi-motion-lite_2.py
 # can be downloaded to RPI per following  
 # wget https://raw.github.com/pageauc/pi-motion-lite/master/pi-motion-lite_2.py
 ```
+
+Futures:
+* Look for other ways to implement this.
+* Change type of camera used
+* Resolve problems with motion blur/lighting/etc.
+* Collect multiple images of one object to insure that at least one is recognized as correct trash type.
