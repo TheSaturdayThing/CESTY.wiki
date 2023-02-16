@@ -44,3 +44,4 @@ $ jupyter-notebook
         http://localhost:8888/?token=3541b78cd96c63395dedb2a8f8ffc5b0252580d7dba5865c
      or http://127.0.0.1:8888/?token=3541b78cd96c63395dedb2a8f8ffc5b0252580d7dba5865c
 ```
+[Next: Testing](https://github.com/TheSaturdayThing/CESTY/wiki/P5:-Testing-with-sample-images)
