@@ -9,7 +9,7 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
   * Insert a blank SD card
   * Choose Operating System (Raspberry Pi OS (**64-bit**) with desktop)
   * Preconfigure the OS
-    * Set Hostname (choose a name that will be easily recognized on the network, e.g. 'rpi4-cesty')
+    * Set Hostname (choose a name that will be easily recognized on the network, e.g. 'rpi-cesty')
     * Enable SSH
     * Set username and password
     * Configure WiFi SSID, password, country 
@@ -47,7 +47,7 @@ SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
 BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"  
 
 $ uname -a
-Linux rpi-cesty 5.15.84-v7l+ #1613 SMP Thu Jan 5 12:01:26 GMT 2023 armv7l GNU/Linux
+Linux rpi-cesty 5.15.61-v8+ #1579 SMP PREEMPT Fri Aug 26 11:16:44 BST 2022 aarch64 GNU/Linux
 ```
 
 * Install TrueType fonts used by other applications.
@@ -58,7 +58,7 @@ $ sudo apt install fonts-dejavu
 Futures:
 * Enable VNC for headless access
 * Alternative installation method that does not use the RPi imager
-* Use another OS variant (e.g. Raspian 64-bit, Ubuntu, server without desktop)
+* Use another OS variant (e.g. Ubuntu, server without desktop)
 * Document install headless process to follow if no KVM is available
 * Document how to image a used SD card  
 * Update RPi eprom bootloader if necessary
