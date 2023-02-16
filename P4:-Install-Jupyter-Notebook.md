@@ -13,9 +13,10 @@ import pprint                                           ## included
 import json                                             ## included
 import os                                               ## included
 ```
-Use 'apt-get' and 'pip3' to install them
+Use 'apt' and 'pip3' to install them
 ```
-$ sudo apt-get install libatlas-base-dev -y
+$ sudo apt install libatlas-base-dev -y
+$ sudo apt install protobuf-compiler -y
 $ pip3 install numpy
 $ pip3 install pandas
 $ pip3 install tensorflow-io
