@@ -19,15 +19,29 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
   * Power on the RPi
     
 Once the system has powered up to the desktop screen and is on the WiFi network, open a command line terminal
-* (need more details)
-* Enable VNC access
 * Update the OS
+```
+$ sudo apt update
+$ sudo apt update
+$ sudo apt full-upgrade
+$ sudo reboot
+```
+* After reboot, clean up downloaded files and unused packages
+```
+$ sudo apt autoremove
+$ sudo apt clean
+```
 * Install TrueType fonts used by other applications.
+```
+$ sudo apt install fonts-dejavu
+```
 
 Futures:
+* Enable VNC for headless access
 * Alternative installation method that does not use the RPi imager
 * Use another OS variant (e.g. Raspian 64-bit, Ubuntu, server without desktop)
 * Document install headless process to follow if no KVM is available
 * Document how to image a used SD card  
+* Update RPi eprom bootloader if necessary
 
 [Next: Configure Python](https://github.com/TheSaturdayThing/CESTY/wiki/P3:-Configure-Python)
