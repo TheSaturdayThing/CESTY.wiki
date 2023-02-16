@@ -31,6 +31,24 @@ $ sudo reboot
 $ sudo apt autoremove
 $ sudo apt clean
 ```
+* Confirm OS version and architecture
+```
+$ sudo cat /etc/os-release
+PRETTY_NAME="Raspbian GNU/Linux 11 (bullseye)"
+NAME="Raspbian GNU/Linux"
+VERSION_ID="11"
+VERSION="11 (bullseye)"
+VERSION_CODENAME=bullseye
+ID=raspbian
+ID_LIKE=debian
+HOME_URL="http://www.raspbian.org/"
+SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
+BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"  
+
+$ uname -a
+Linux rpi-cesty 5.15.84-v7l+ #1613 SMP Thu Jan 5 12:01:26 GMT 2023 armv7l GNU/Linux
+```
+
 * Install TrueType fonts used by other applications.
 ```
 $ sudo apt install fonts-dejavu
