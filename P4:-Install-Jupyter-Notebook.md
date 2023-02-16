@@ -23,7 +23,7 @@ $ pip3 install tensorflow
 $ pip3 install Pillow
 $ pip3 install matplotlib
 ```
-We are not able to install the Jupyter notebook
+We are now able to install the Jupyter notebook
 ```
 $ pip3 install jupyter
 ```
