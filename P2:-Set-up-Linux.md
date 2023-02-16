@@ -22,14 +22,13 @@ The turnkey solution for writing the OS image to the microSD card uses the '**Ra
 Once the system has powered up to the desktop screen and is on the WiFi network, open a command line terminal
 * Update the OS
 ```
-$ sudo apt update
-$ sudo apt update
-$ sudo apt full-upgrade
+$ sudo apt update -y
+$ sudo apt full-upgrade -y
 $ sudo reboot
 ```
 * After reboot, clean up downloaded files and unused packages
 ```
-$ sudo apt autoremove
+$ sudo apt autoremove -y
 $ sudo apt clean
 ```
 * Confirm OS version and architecture
@@ -47,12 +46,12 @@ SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
 BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"  
 
 $ uname -a
-Linux rpi-cesty 5.15.61-v8+ #1579 SMP PREEMPT Fri Aug 26 11:16:44 BST 2022 aarch64 GNU/Linux
+Linux rpi-cesty 5.15.84-v8+ #1613 SMP PREEMPT Thu Jan 5 12:03:08 GMT 2023 aarch64 GNU/Linux
 ```
 
 * Install TrueType fonts used by other applications.
 ```
-$ sudo apt install fonts-dejavu
+$ sudo apt install fonts-dejavu -y
 ```
 
 Futures:
