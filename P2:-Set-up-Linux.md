@@ -1,12 +1,13 @@
-The default OS for the Raspberry Pi is '**Raspian**' (based on Debian Linux).  
+The default OS for the Raspberry Pi is '**Raspbian**' (based on Debian Linux).  
 While the RPi-4 is a 64-bit architecture, the default OS is still 32-bit.  
 This can still make use of system memory greater than 4 GB, though individual applications are limited to a 3 GB footprint.  
-A 64-bit version of Raspian is available as of 2022, but is missing some features of the 32-bit OS.
+A 64-bit version of Raspbian is available as of 2022, but is missing some features of the 32-bit OS.  
+However, the Python TensorFlow module is 64-bit only, so we need to install the **64-bit OS**.
 
 The turnkey solution for writing the OS image to the microSD card uses the '**Raspberry Pi Imager**' app.  
 * Download, install, and run the [Raspberry Pi Imager](http://rptl.io/imager) (available for Windows/macOS/Unbuntu) on your computer.  
   * Insert a blank SD card
-  * Choose Operating System (default is Raspberry Pi OS (32-bit) with desktop)
+  * Choose Operating System (Raspberry Pi OS (**64-bit**) with desktop)
   * Preconfigure the OS
     * Set Hostname (choose a name that will be easily recognized on the network, e.g. 'rpi4-cesty')
     * Enable SSH
