@@ -5,5 +5,6 @@
 TO DO
 * Resolve runtime errors with file permissions on truetype font dir and path to "models"
 * VNC window runs very slowly and times out 
+* Try using a lighter weight browser (not Chromium)
 * Pre-trained examples
 * New examples from users
