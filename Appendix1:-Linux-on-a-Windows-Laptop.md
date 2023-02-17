@@ -3,7 +3,6 @@ This allows Linux to be run within a VM in parallel with the Windows OS.
 
 To install WSL, administrtor access to Windows Powershell is required.
 
-Note that WSL has a mount to the Windows files system for accessing data,  
-however Windows should **NOT** be used to make changes to files in the WSL system,
-as [corruption](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/) can occur.
+Note that the WSL and the Windows files system cross-mount each other for accessing data,  
+however [Do NOT access your Linux files via the Windows AppData folder](https://blogs.msdn.microsoft.com/commandline/2016/11/17/do-not-change-linux-files-using-windows-apps-and-tools/) as file corruption can occur.
 
