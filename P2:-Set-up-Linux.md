@@ -49,6 +49,11 @@ $ uname -a
 Linux rpi-cesty 5.15.84-v8+ #1613 SMP PREEMPT Thu Jan 5 12:03:08 GMT 2023 aarch64 GNU/Linux
 ```
 
+* Enable python-3 virtual environments
+```
+$ sudo apt install python3-venv
+```
+
 * Install TrueType fonts used by other applications.
 ```
 $ sudo apt install fonts-dejavu -y
