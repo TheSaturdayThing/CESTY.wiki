@@ -31,8 +31,8 @@ wheel             0.34.2
 wrapt             1.12.1
 
 ``` 
-From the list, we see we are missing the module '**virtualenv**' which we need for setting up a Python Virtual Environment.
-We can use pip3 to install it.
+If we see we are missing the module '**virtualenv**' that is needed for setting up a Python Virtual Environment,
+we can use pip3 to install it.
 ```
 $ sudo pip3 install virtualenv
 ```
