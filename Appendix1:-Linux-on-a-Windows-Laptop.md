@@ -11,5 +11,13 @@ TO DO
 ```
 $ sudo apt install python3-venv
 ```
-* Resolve tensorflow error: "UserWarning: unable to load libtensorflow_io_plugins.so"
+* Resolve tensorflow W (warnings): "UserWarning: unable to load libtensorflow_io_plugins.so"
     * possibly missing video driver for Ubuntu
+    * is use of GPU optional?
+* Download 2.8 GB zip archive from kaggle with training set
+* Put archive is Linux filesystem
+    * ~/python-cesty/notebooks/kaggle/input/tacotrashdataset
+* Need to install unzip to expand archives to 3.1 GB
+```
+$ sudo apt install unzip
+```
