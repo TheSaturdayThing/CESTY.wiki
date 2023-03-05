@@ -13,7 +13,10 @@ import pprint                                           ## included
 import json                                             ## included
 import os                                               ## included
 ```
-Use 'apt' and 'pip3' to install them
+Use 'apt' and 'pip3' to install them  
+(if you run out of memory when running 'pip3', i,e. it gets 'Killed',  
+or have conflicts with previous downloads,  
+add the switch --no-cache-dir)
 ```
 $ sudo apt install libatlas-base-dev -y
 $ sudo apt install protobuf-compiler -y
