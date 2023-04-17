@@ -9,8 +9,13 @@ Since Ubuntu on WSL seems to work better, here are the installation steps to fol
   * Ubuntu Server 22.04.02 LTS (64-bit)
 * Follow the usual steps for flashing/installing/booting/logging into the OS on the RPi-4
 * From the console command line
-  * $ sudo apt update
-  * $ sudo apt upgrade
+  * $ sudo apt update -y
+  * $ sudo apt full-upgrade -y
+  * $ sudo reboot
+* After reboot, clean up downloaded files and unused packages
+  * $ sudo apt autoremove -y
+  * $ sudo apt clean
+* Install the desktop and browser   
   * $ sudo apt install ubuntu-desktop-minimal
   * $ sudo apt install firefox
 * Reboot the RPi-4 and then follow the steps for installing Python, etc.
