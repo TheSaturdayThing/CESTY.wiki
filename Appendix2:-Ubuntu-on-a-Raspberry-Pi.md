@@ -19,9 +19,7 @@ Since Ubuntu on WSL seems to work better, here are the installation steps to fol
   * $ sudo add-apt-repository ppa:deadsnakes/ppa
   * $ sudo apt update
   * $ sudo apt install python3.7
-  * $ sudo apt install python3.7-pip
   * $ sudo apt install python3.7-venv
-  * $ sudo pip3.7 install virtualenv
 * Install TrueType fonts used by other applications.
   * $ sudo apt install fonts-dejavu
 * Reboot the RPi-4, clean up downloaded files and unused packages, and then continue with steps to update python
@@ -33,4 +31,5 @@ Since Ubuntu on WSL seems to work better, here are the installation steps to fol
   * $ cd python37-cesty
   * $ source bin/activate
   * (python37-cesty) pi@rpi-cesty:~/python37-cesty $
+    * $ pip3 install --upgrade pip
 
