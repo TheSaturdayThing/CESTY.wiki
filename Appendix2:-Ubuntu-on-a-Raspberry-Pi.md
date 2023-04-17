@@ -21,9 +21,16 @@ Since Ubuntu on WSL seems to work better, here are the installation steps to fol
   * $ sudo apt install python3.7
   * $ sudo apt install python3.7-pip
   * $ sudo apt install python3.7-venv
+  * $ sudo pip3.7 install virtualenv
 * Install TrueType fonts used by other applications.
   * $ sudo apt install fonts-dejavu
 * Reboot the RPi-4, clean up downloaded files and unused packages, and then continue with steps to update python
   * $ sudo apt autoremove -y
   * $ sudo apt clean
+* Create an app specific version of Python-3 in our home dir (since this a user-specific version, we do not need to use 'sudo'
+  * $ cd ~
+  * $ python3.7 -m venv python37-cesty
+  * $ cd python37-cesty
+  * $ source bin/activate
+  * (python37-cesty) pi@rpi-cesty:~/python37-cesty $
 
