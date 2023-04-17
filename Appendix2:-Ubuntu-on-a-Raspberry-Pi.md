@@ -1,6 +1,6 @@
-There has been inconsistent behavior with getting the image recognition working with RPi4 running Raspian.
-Since Ubuntu on WSL seems to work better, here are the installation steps to follow for the Pi.
-(to keep things as lightweight as possible, we install the server version of Ubuntu and configure it with a minimal desktop):
+There has been inconsistent behavior with getting the image recognition working on the RPi-4 running Raspian.  
+Since Ubuntu on WSL seems to work better, here are the installation steps to follow for the Pi.  
+(to keep things as lightweight as possible, we will install the server version of Ubuntu and configure it with a minimal desktop):
 
 * The RPi-4 needs to have at least 2 GB of memory
 * From the Raspberry Pi Imager, choose
