@@ -16,8 +16,11 @@ Since Ubuntu on WSL seems to work better, here are the installation steps to fol
   * $ sudo apt install ubuntu-desktop-minimal
   * $ sudo apt install firefox
 * Install python tools
-  * $ sudo apt install python3-pip
-  * $ sudo apt install python3-venv
+  * $ sudo add-apt-repository ppa:deadsnakes/ppa
+  * $ sudo apt update
+  * $ sudo apt install python3.7
+  * $ sudo apt install python3.7-pip
+  * $ sudo apt install python3.7-venv
 * Install TrueType fonts used by other applications.
   * $ sudo apt install fonts-dejavu
 * Reboot the RPi-4, clean up downloaded files and unused packages, and then continue with steps to update python
