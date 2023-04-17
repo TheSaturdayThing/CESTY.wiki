@@ -40,10 +40,10 @@ And then create an app specific version of Python-3 in our home dir
 (since this a user-specific version, we do not need to use 'sudo'
 ```
 $ cd
-$ python3 -m venv python-cesty
-$ cd python-cesty
+$ python3 -m venv python3-cesty
+$ cd python3-cesty
 $ source bin/activate
-(python-cesty) pi@rpi-cesty:~/python-cesty $
+(python3-cesty) pi@rpi-cesty:~/python3-cesty $
 ```
 
 Futures:
