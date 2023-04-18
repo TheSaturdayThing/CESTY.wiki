@@ -20,9 +20,10 @@ We will also use python 3.10 which is the default version in Ubuntu.
 * Install packages that we will need for compiling tensorflow
   * $ sudo apt install libatlas-base-dev -y
   * $ sudo apt install protobuf-compiler -y
-* Install and upgrade pip
-  * sudo apt install python3-pip -y
-  * sudo pip3 install --upgrade pip 
+* Install and upgrade virtualenv and pip
+  * $ sudo apt install python3-venv -y
+  * $ sudo apt install python3-pip -y
+  * $ sudo pip3 install --upgrade pip 
 * Reboot the RPi-4, clean up downloaded files and unused packages, and then continue with steps to update python
   * $ sudo apt autoremove -y
   * $ sudo apt clean
