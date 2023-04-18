@@ -9,6 +9,10 @@ or the default Ubuntu Python of 3.10.6.
 
 There is a version of Anaconda Python 3.10 here:
 
-https://www.anaconda.com/products/distribution
+Since the RPi is an ARM 64 architecture,
+we need to use MiniForge instead of the Anacoda x8664
+
+https://github.com/conda-forge/miniforge
+
 
 
