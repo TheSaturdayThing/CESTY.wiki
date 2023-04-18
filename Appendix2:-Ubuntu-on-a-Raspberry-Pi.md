@@ -9,7 +9,7 @@ We will also use python 3.10 which is the default version in Ubuntu.
   * Ubuntu Server 22.04.02 LTS (64-bit)
 * Follow the usual steps for flashing/installing/booting/logging into the OS on the RPi-4
 * From the console command line
-  * $ sudo add-apt-repository universe
+  * [ $ sudo add-apt-repository universe ]
   * $ sudo apt update -y
   * $ sudo apt full-upgrade -y
 * Install the desktop and browser   
@@ -20,10 +20,10 @@ We will also use python 3.10 which is the default version in Ubuntu.
 * Install packages that we will need for compiling tensorflow
   * $ sudo apt install libatlas-base-dev -y
   * $ sudo apt install protobuf-compiler -y
-* Install and upgrade virtualenv and pip
+* Install [ and upgrade ] virtualenv and pip
   * $ sudo apt install python3-venv -y
   * $ sudo apt install python3-pip -y
-  * $ sudo pip3 install --upgrade pip 
+  * [ $ sudo pip3 install --upgrade pip ]
 * Reboot the RPi-4, clean up downloaded files and unused packages, and then continue with steps to update python
   * $ sudo apt autoremove -y
   * $ sudo apt clean
@@ -33,9 +33,10 @@ We will also use python 3.10 which is the default version in Ubuntu.
   * $ cd python3-cesty
   * $ source bin/activate
   * (python3-cesty) pi@rpi-cesty:~/python3-cesty $
-    * $ pip3 install numpy
+    * [ $ pip3 install numpy ]
     * $ pip3 install pandas
-    * $ pip3 install tensorflow-io[tensorflow]
+    * [ $ pip3 install tensorflow-io ]
+    * $ pip3 install tensorflow==2.3.0
     * $ pip3 install Pillow
     * $ pip3 install matplotlib
 * We are now able to install the Jupyter notebook
