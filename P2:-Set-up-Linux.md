@@ -73,9 +73,11 @@ Select Finish, then Reboot when prompted
 $ sudo apt install firefox-esr -y
 $ sudo apt install git -y
 ```
-* Enable python-3 virtual environments
+* Enable python-3 virtual environments and pip  
+[**DO NOT upgrade pip as this will cause problems building object_detection**]
 ```
 $ sudo apt install python3-venv
+$ sudo apt install python3-pip
 ```
 
 * Install TrueType fonts used by other applications.
