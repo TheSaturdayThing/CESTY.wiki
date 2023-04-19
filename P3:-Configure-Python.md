@@ -30,13 +30,7 @@ Werkzeug          1.0.1
 wheel             0.34.2
 wrapt             1.12.1
 
-``` 
-If we see we are missing the module '**virtualenv**' that is needed for setting up a Python Virtual Environment,
-we can use pip3 to install it.
-```
-$ sudo pip3 install virtualenv
-```
-And then create an app specific version of Python-3 in our home dir
+We need to create an app specific version of Python-3 in our home dir
 (since this a user-specific version, we do not need to use 'sudo'
 ```
 $ cd
