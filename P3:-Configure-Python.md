@@ -6,14 +6,14 @@ that we can isolate the system from changes we make for an application.
 To symplify installation of Python-3 package modules, we can use '**pip3**';  
 this will have already been upgraded to the latest version when we updated the OS earlier in this Wiki.  
 ```
-$ sudo python3 --version
+$ python3 --version
 Python 3.9.2
-$ sudo pip3 --version
+$ pip3 --version
 pip 20.3.4 from /usr/lib/python3/dist-packages/pip (python 3.9)
 ```
 We can list what modules are installed with the command
 ```
-$ sudo pip3 list
+$ pip3 list
 Package           Version
 ----------------- ---------
 arandr            0.1.10
@@ -29,9 +29,9 @@ webencodings      0.5.1
 Werkzeug          1.0.1
 wheel             0.34.2
 wrapt             1.12.1
-
-We need to create an app specific version of Python-3 in our home dir
-(since this a user-specific version, we do not need to use 'sudo'
+```
+We need to create a virtual environment with an app specific version of Python3 in our home dir
+(since this a user-specific version, we do not need to use 'sudo')
 ```
 $ cd
 $ python3 -m venv python3-cesty
@@ -39,8 +39,4 @@ $ cd python3-cesty
 $ source bin/activate
 (python3-cesty) pi@rpi-cesty:~/python3-cesty $
 ```
-
-Futures:
-* Upgrade pip3 and Python Virtual Environment to latest version
-
 [Next: Install Jupyter Notebook](https://github.com/TheSaturdayThing/CESTY/wiki/P4:-Install-Jupyter-Notebook)
