@@ -15,14 +15,17 @@ import os                                               ## included
 ```
 Use 'apt' and 'pip3' to install them  
 (if you run out of memory when running 'pip3', i,e. it gets 'Killed',  
-or have conflicts with previous downloads,  
-add the switch --no-cache-dir)
+or have conflicts with previous downloads, add the switch --no-cache-dir)  
+
+Install the libs and compiler we will need to build object_detection.
 ```
 $ sudo apt install libatlas-base-dev -y
 $ sudo apt install protobuf-compiler -y
-$ pip3 install numpy
+```
+Install python packages we will need to build object_detection.  
+(the build process will read in the numpy and tensorflow-io version as required)
+```
 $ pip3 install pandas
-$ pip3 install tensorflow-io
 $ pip3 install tensorflow
 $ pip3 install Pillow
 $ pip3 install matplotlib
