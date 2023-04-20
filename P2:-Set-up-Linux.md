@@ -49,8 +49,7 @@ $ uname -a
 Linux rpi-cesty 5.15.84-v8+ #1613 SMP PREEMPT Thu Jan 5 12:03:08 GMT 2023 aarch64 GNU/Linux
 ```
 
-* Enable python-3 virtual environments and pip  
-[**DO NOT upgrade pip as this will cause problems building object_detection**]
+* Enable python-3 virtual environments and pip (if not already installed by default)
 ```
 $ sudo apt install python3-venv
 $ sudo apt install python3-pip
@@ -67,5 +66,6 @@ Futures:
 * Document install headless process to follow if no KVM is available
 * Document how to image a used SD card  
 * Update RPi eprom bootloader if necessary
+* Upgrade pip3 for system
 
 [Next: Configure Python](https://github.com/TheSaturdayThing/CESTY/wiki/P3:-Configure-Python)
