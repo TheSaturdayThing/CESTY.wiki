@@ -22,9 +22,10 @@ Install the libs and compiler we will need to build object_detection.
 $ sudo apt install libatlas-base-dev -y
 $ sudo apt install protobuf-compiler -y
 ```
-Install python packages we will need to build object_detection.  
+Update the local pip3 and install python packages we will need to build object_detection.  
 (the build process will read in the numpy and tensorflow-io version as required)
 ```
+$ python3 -m pip install --upgrade pip
 $ pip3 install pandas
 $ pip3 install tensorflow
 $ pip3 install Pillow
