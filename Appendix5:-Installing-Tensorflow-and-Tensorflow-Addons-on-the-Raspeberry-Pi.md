@@ -1,10 +1,10 @@
 Tensorflow (TF) and Tensorflow-Addons (TFA) are used in the image recognition notebook,
-however, not all versions are available for the Raspberry Pi's ARM64 architecture.
+but not all versions are available for the Raspberry Pi's ARM64 architecture.
 
-Rather than build them from scratch, there are some pre-compiled wheels on GitHub:
+Rather than build them from scratch, there are some pre-compiled wheels available for download and install:
 
 TFA 0.14.0:  
- https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
+https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
 
 which is linked with
 
