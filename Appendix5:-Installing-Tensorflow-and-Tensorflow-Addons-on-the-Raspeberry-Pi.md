@@ -1,18 +1,14 @@
 Tensorflow (TF) and Tensorflow-Addons (TFA) are used in the image recognition notebook,
 but not all versions are available for the Raspberry Pi's ARM64 architecture.
 
-Rather than build them from scratch, there are some pre-compiled wheels available for download and install:
-
-TFA 0.14.0 (also 0.13.0):  
-https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
-
-which is linked with
-
-TF 2.5.0 (also 2.5.1 and 2.6.0):  
-https://qengineering.eu/install-tensorflow-2.5-on-raspberry-64-os.html
-
-However, the TF 2.5.0 release is for the older 64-bit Buster OS running Python 3.7:  
+Rather than build TF from scratch, there are some pre-compiled wheels available for download and install:  
 https://github.com/Qengineering/TensorFlow-Raspberry-Pi_64-bit
 
-The older Buster image file can be found at:  
-https://downloads.raspberrypi.org/raspios_armhf/images/raspios_armhf-2021-05-28/
+For example the latest on that site for 64-bit Debian Bullseye is TF 2.10.0:  
+https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html
+
+Unfortunately there is not a pre-compiled wheel for the matching Tensorflow-Addons:  
+https://github.com/tensorflow/addons
+
+Compiling the latest TFA 0.20.0 release which is matched with TF 2.10.0 will require installation of Bazel version 5.3.0:  
+https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
