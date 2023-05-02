@@ -11,6 +11,6 @@ https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html
 Unfortunately there is not a pre-compiled wheel for the matching Tensorflow-Addons:  
 https://github.com/tensorflow/addons
 
-Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using Bazel version 5.2.0:  
-(TF 2.11.0 uses Bazel 5.3.0)  
+Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using Bazel version 5.3.0:  
+(TF 2.10.0 was compiled with Bazel 5.2.0)  
 https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
