@@ -4,8 +4,9 @@ but not all versions are available for the Raspberry Pi's ARM64 architecture.
 Rather than build TF from scratch, there are some pre-compiled wheels available for download and install:  
 https://github.com/Qengineering/TensorFlow-Raspberry-Pi_64-bit
 
-For example the latest on that site for 64-bit Debian Bullseye is TF 2.10.0:  
-https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html
+For example the latest on that site for 64-bit Debian Bullseye is TF 2.10.0;  
+(you will need to use pip to install the 'wheel' package before following the steps to install TF):  
+https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html  
 
 Unfortunately there is not a pre-compiled wheel for the matching Tensorflow-Addons:  
 https://github.com/tensorflow/addons
