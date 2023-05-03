@@ -14,8 +14,8 @@ https://github.com/tensorflow/addons
 Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using **bazel 5.3.0**:  
 (TF 2.10.0 was compiled with **bazel 5.2.0**)  
 
-In order to improve compiler performance, follow these steps to increase swap size using ZRAM:
-(by default, a 2GB Rpi4 only has 99MB of swap; we want to increase to 3000MB)  
+In order to improve compiler performance, follow these steps to increase swap size using ZRAM:  
+(by default, a 2GB Rpi4 only has 99 MB of swap ('free -m'); we want to increase it to 3698 MB)  
 https://qengineering.eu/install-raspberry-64-os.html
 
 Steps for installing the **bazel** compiler are here:  
