@@ -19,8 +19,8 @@ In order to improve compiler performance, follow these steps to increase swap si
 https://qengineering.eu/install-raspberry-64-os.html
 
 Steps for installing the **bazel** compiler are here:  
-(use 'wget https://github.com/bazelbuild/bazel/releases/download/5.2.0/bazel-5.2.0-dist.zip') 
-(also note that the new arg in compile.sh has no spaces in it: " -J-Xmx800M " ) 
+(use 'wget https://github.com/bazelbuild/bazel/releases/download/5.2.0/bazel-5.2.0-dist.zip')  
+(also note that the new arg in compile.sh has no spaces in it: **" -J-Xmx800M "** )  
 https://qengineering.eu/install-tensorflow-2.4.0-on-raspberry-64-os.html#bazel  
 
 Finally, build TFA from scratch:  
