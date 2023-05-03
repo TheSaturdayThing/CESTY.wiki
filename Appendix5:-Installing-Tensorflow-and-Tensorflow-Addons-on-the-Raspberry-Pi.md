@@ -23,6 +23,22 @@ Steps for installing the **bazel** compiler are here and will take about an hour
 (use 'wget https://github.com/bazelbuild/bazel/releases/download/5.3.0/bazel-5.3.0-dist.zip')  
 (also note that the new arg added in compile.sh has no spaces in it: **" -J-Xmx800M "** )   
 https://qengineering.eu/install-tensorflow-2.4.0-on-raspberry-64-os.html#bazel  
+```
+$ env EXTRA_BAZEL_ARGS="--host_javabase=@local_jdk//:jdk" bash ./compile.sh
+Wed  3 May 17:05:12 EDT 2023
+🍃  Building Bazel from scratch......
+🍃  Building Bazel with Bazel.
+.WARNING: Option 'host_javabase' is deprecated
+INFO: Analyzed target //src:bazel_nojdk (368 packages loaded, 10303 targets configured).
+INFO: Found 1 target...
+[1 / 11] [Prepa] Writing file external/com_google_protobuf/protoc-2.params
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.google.devtools.build.lib.unsafe.StringUnsafe
+(file:/tmp/bazel_wvFlq2ab/archive/libblaze.jar) to constructor java.lang.String(byte[],byte)
+WARNING: Please consider reporting this to the maintainers of com.google.devtools.build.lib.unsafe.StringUnsafe
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+```
+
 
 Finally, build TFA from scratch:  
 https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
