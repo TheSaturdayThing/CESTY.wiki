@@ -14,3 +14,6 @@ https://github.com/tensorflow/addons
 Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using Bazel version 5.3.0:  
 (TF 2.10.0 was compiled with Bazel 5.2.0)  
 https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
+
+In order to improve compiler performance, follow the steps here to increase swap size using ZRAM:  
+https://qengineering.eu/install-raspberry-64-os.html
