@@ -16,11 +16,12 @@ Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using
 
 In order to improve compiler performance, follow these steps to increase swap size using ZRAM:  
 (by default, a 2GB Rpi4 only has 99 MB of swap ('free -m'); we want to increase it to 3698 MB)  
+(also having the Chromium browser open uses over half of the free memory on the RPi)    
 https://qengineering.eu/install-raspberry-64-os.html
 
-Steps for installing the **bazel** compiler are here:  
-(use 'wget https://github.com/bazelbuild/bazel/releases/download/5.2.0/bazel-5.2.0-dist.zip')  
-(also note that the new arg in compile.sh has no spaces in it: **" -J-Xmx800M "** )  
+Steps for installing the **bazel** compiler are here and will take about an hour to complete:  
+(use 'wget https://github.com/bazelbuild/bazel/releases/download/5.3.0/bazel-5.3.0-dist.zip')  
+(also note that the new arg added in compile.sh has no spaces in it: **" -J-Xmx800M "** )   
 https://qengineering.eu/install-tensorflow-2.4.0-on-raspberry-64-os.html#bazel  
 
 Finally, build TFA from scratch:  
