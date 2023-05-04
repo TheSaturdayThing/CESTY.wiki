@@ -91,6 +91,8 @@ INFO: Found 1 target..
 $ bazel-bin/build_pip_pkg artifacts
 
 $ pip install artifacts/tensorflow_addons-*.whl
+
+$ bazel clean --expunge
 ```
 
 
