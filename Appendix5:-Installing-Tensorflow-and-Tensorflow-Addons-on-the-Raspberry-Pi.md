@@ -8,7 +8,8 @@ https://github.com/Qengineering/TensorFlow-Raspberry-Pi_64-bit
 (you will need to use pip to install the 'wheel' package before following the steps to install TF):  
 https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html  
 ```
-# Note that With the lastest pip3 in your Python 3.9 virtual environment you can also do 
+# Note that With the latest pip3 in your Python 3.9 virtual environment you can also do 
+$ pip3 install tensorflow_io_gcs_filesystem
 $ pip3 install tensorflow==2.10.0
 # However, you will have to still meet the dependencies for numpy and protobuf
 ```
