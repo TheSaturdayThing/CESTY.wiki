@@ -94,7 +94,15 @@ $ pip install artifacts/tensorflow_addons-*.whl
 
 $ bazel clean --expunge
 ```
+Now that we have installed Tensorflow (and numpy) and Tensorflow-Addons, we can install other required packages
+```
+$ sudo apt install protobuf-compiler -y
 
+$ pip3 install pandas
+$ pip3 install Pillow
+$ pip3 install matplotlib
+$ pip3 install jupyter
+```
 
 
 
