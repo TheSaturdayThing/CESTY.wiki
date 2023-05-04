@@ -43,3 +43,56 @@ WARNING: Use --illegal-access=warn to enable warnings of further illegal reflect
 Finally, build TFA from scratch:  
 https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
 
+```
+$ cd python3.9-cesty
+$ source bin/activate
+$ mkdir tfa
+$ cd tfa
+
+$ git clone https://github.com/tensorflow/addons.git
+$ cd addons
+
+$ git fetch
+$ git branch -r
+$ git swich r0.20
+$ git pull
+
+$ python3 ./configure.py
+
+Configuring TensorFlow Addons to be built from source...
+> Building only CPU ops
+
+Build configurations successfully written to .bazelrc :
+
+build --action_env TF_HEADER_DIR="/home/pi/python3.9-cesty/lib/python3.9/site-packages/tensorflow/include"
+build --action_env TF_SHARED_LIBRARY_DIR="/home/pi/python3.9-cesty/lib/python3.9/site-packages/tensorflow/python"
+build --action_env TF_SHARED_LIBRARY_NAME="_pywrap_tensorflow_internal.so"
+build --action_env TF_CXX11_ABI_FLAG="1"
+build --action_env TF_CPLUSPLUS_VER="c++17"
+build --spawn_strategy=standalone
+build --strategy=Genrule=standalone
+build  --experimental_repo_remote_exec
+build -c opt
+build --cxxopt="-D_GLIBCXX_USE_CXX11_ABI=1"
+build --cxxopt=-std=c++17
+build --host_cxxopt=-std=c++17
+
+$ bazel build build_pip_pkg
+
+Extracting Bazel installation...
+Starting local Bazel server and connecting to it...
+WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/tensorflow/runtime/archive/91d765cad5599f9710973d3e34d4dc22583e2e79.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
+WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/llvm/llvm-project/archive/10939d1d580b9d3c9c2f3539c6bdb39f408179c0.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
+WARNING: /home/pi/.cache/bazel/_bazel_pi/04526331951f7485761a3c99667fad5c/external/local_config_tf/BUILD:11775:8: target '_pywrap_tensorflow_internal.so' is both a rule and a file; please choose another name for the rule
+WARNING: Download from https://mirror.bazel.build/github.com/bazelbuild/rules_cc/archive/081771d4a0e9d7d3aa0eed2ef389fa4700dfb23e.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
+INFO: Analyzed target //:build_pip_pkg (65 packages loaded, 655 targets configured).
+INFO: Found 1 target..
+
+$ bazel-bin/build_pip_pkg artifacts
+
+$ pip install artifacts/tensorflow_addons-*.whl
+```
+
+
+
+
