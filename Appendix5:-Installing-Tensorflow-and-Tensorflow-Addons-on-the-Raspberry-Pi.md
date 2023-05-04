@@ -19,7 +19,7 @@ In order to improve compiler performance, follow these steps to increase swap si
 (also having the Chromium browser open uses over half of the free memory on the RPi)    
 https://qengineering.eu/install-raspberry-64-os.html
 
-Steps for installing the **bazel** compiler are here and will take about an hour to complete:  
+Steps for installing the **bazel** compiler are here and will take about 1 hour to complete:  
 (use 'wget https://github.com/bazelbuild/bazel/releases/download/5.3.0/bazel-5.3.0-dist.zip')  
 (also note that the new arg added in compile.sh has no spaces in it: **" -J-Xmx800M "** )   
 https://qengineering.eu/install-tensorflow-2.4.0-on-raspberry-64-os.html#bazel  
@@ -40,9 +40,7 @@ WARNING: Use --illegal-access=warn to enable warnings of further illegal reflect
 ```
 
 
-Finally, build TFA from scratch:  
-https://qengineering.eu/install-tensorflow-addons-on-raspberry-64-os.html
-
+Finally, build TFA r0.20 from scratch (takes about 10 minutes):  
 ```
 $ cd python3.9-cesty
 $ source bin/activate
@@ -81,10 +79,14 @@ $ bazel build build_pip_pkg
 
 Extracting Bazel installation...
 Starting local Bazel server and connecting to it...
-WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/tensorflow/runtime/archive/91d765cad5599f9710973d3e34d4dc22583e2e79.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
-WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/llvm/llvm-project/archive/10939d1d580b9d3c9c2f3539c6bdb39f408179c0.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
-WARNING: /home/pi/.cache/bazel/_bazel_pi/04526331951f7485761a3c99667fad5c/external/local_config_tf/BUILD:11775:8: target '_pywrap_tensorflow_internal.so' is both a rule and a file; please choose another name for the rule
-WARNING: Download from https://mirror.bazel.build/github.com/bazelbuild/rules_cc/archive/081771d4a0e9d7d3aa0eed2ef389fa4700dfb23e.tar.gz failed: class java.io.FileNotFoundException GET returned 404 Not Found
+WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/tensorflow/runtime/archive/91d765cad5599f9710973d3e34d4dc22583e2e79.tar.gz
+failed: class java.io.FileNotFoundException GET returned 404 Not Found
+WARNING: Download from https://storage.googleapis.com/mirror.tensorflow.org/github.com/llvm/llvm-project/archive/10939d1d580b9d3c9c2f3539c6bdb39f408179c0.tar.gz
+failed: class java.io.FileNotFoundException GET returned 404 Not Found
+WARNING: /home/pi/.cache/bazel/_bazel_pi/04526331951f7485761a3c99667fad5c/external/local_config_tf/BUILD:11775:8:
+target '_pywrap_tensorflow_internal.so' is both a rule and a file; please choose another name for the rule
+WARNING: Download from https://mirror.bazel.build/github.com/bazelbuild/rules_cc/archive/081771d4a0e9d7d3aa0eed2ef389fa4700dfb23e.tar.gz
+failed: class java.io.FileNotFoundException GET returned 404 Not Found
 INFO: Analyzed target //:build_pip_pkg (65 packages loaded, 655 targets configured).
 INFO: Found 1 target..
 
