@@ -1,25 +1,30 @@
 Tensorflow (TF) and Tensorflow-Addons (TFA) are used in the image recognition notebook,
 but not all versions are available for the Raspberry Pi's ARM64 architecture.
 
-Rather than build TF from scratch, there are some pre-compiled wheels available for download and install:  
+* Rather than build TF from scratch, there are some pre-compiled wheels available for download and install:  
 https://github.com/Qengineering/TensorFlow-Raspberry-Pi_64-bit
 
-For example the latest on that site for 64-bit Debian Bullseye is TF 2.10.0;  
+* For example the latest on that site for 64-bit Debian Bullseye is TF 2.10.0;  
 (you will need to use pip to install the 'wheel' package before following the steps to install TF):  
 https://qengineering.eu/install-tensorflow-on-raspberry-64-os.html  
+```
+# Note that With the lastest pip3 in your Python 3.9 virtual environment you can also do 
+$ pip3 install tensorflow==2.10.0
+# However, you will have to still meet the dependencies for numpy and protobuf
+```
 
-Unfortunately there is not a pre-compiled wheel for the matching Tensorflow-Addons:  
+* Unfortunately there is not a pre-compiled wheel for the matching Tensorflow-Addons:  
 https://github.com/tensorflow/addons
 
-Compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using **bazel 5.3.0**:  
+You will need to compile the latest TFA 0.20.0 release (which is compatible with TF 2.10.0) using **bazel 5.3.0**:  
 (TF 2.10.0 was compiled with **bazel 5.2.0**)  
 
-In order to improve compiler performance, follow these steps to increase swap size using ZRAM:  
-(by default, a 2GB Rpi4 only has 99 MB of swap ('free -m'); we want to increase it to 3698 MB)  
-(also having the Chromium browser open uses over half of the free memory on the RPi)    
+* In order to improve compiler performance, follow these steps to increase swap size using **ZRAM**:  
+(by default, a 2GB Rpi4 only has 99 MB of swap ('free -m'); you need to increase it to 3698 MB)  
+(also having mulitple tabs in the Chromium browser open will use up a lot of memory)    
 https://qengineering.eu/install-raspberry-64-os.html
 
-Steps for installing the **bazel** compiler are here and will take about 1 hour to complete:  
+* Steps for installing the **bazel** compiler are here and will take about 1 hour to complete:  
 (use 'wget https://github.com/bazelbuild/bazel/releases/download/5.3.0/bazel-5.3.0-dist.zip')  
 (also note that the new arg added in compile.sh has no spaces in it: **" -J-Xmx800M "** )   
 https://qengineering.eu/install-tensorflow-2.4.0-on-raspberry-64-os.html#bazel  
@@ -40,7 +45,7 @@ WARNING: Use --illegal-access=warn to enable warnings of further illegal reflect
 ```
 
 
-Finally, build TFA r0.20 from scratch (takes about 10 minutes):  
+* Finally, build TFA r0.20 from scratch (takes about 10 minutes):  
 ```
 $ cd python3.9-cesty
 $ source bin/activate
@@ -96,7 +101,7 @@ $ pip install artifacts/tensorflow_addons-*.whl
 
 $ bazel clean --expunge
 ```
-Now that we have installed Tensorflow (and numpy) and Tensorflow-Addons, we can install other required packages
+* Now that you have installed Tensorflow (and numpy and protobuf) and Tensorflow-Addons, you can install other required packages
 ```
 $ sudo apt install protobuf-compiler -y
 
