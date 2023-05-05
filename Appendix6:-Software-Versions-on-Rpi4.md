@@ -23,6 +23,25 @@ gcc (Debian 10.2.1-6) 10.2.1 20210110
 Copyright (C) 2020 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+$ java --version
+openjdk 11.0.18 2023-01-17
+OpenJDK Runtime Environment (build 11.0.18+10-post-Debian-1deb11u1)
+OpenJDK 64-Bit Server VM (build 11.0.18+10-post-Debian-1deb11u1, mixed mode)
+```
+```
+$ apt list | grep protobuf-compiler
+protobuf-compiler-grpc-java-plugin/stable 1.26.0+ds-1 arm64
+protobuf-compiler-grpc-java-plugin/stable 1.26.0+ds-1 armhf
+protobuf-compiler-grpc/stable 1.30.2-3 arm64
+protobuf-compiler-grpc/stable 1.30.2-3 armhf
+protobuf-compiler/stable,now 3.12.4-1 arm64 [installed]
+protobuf-compiler/stable 3.12.4-1 armhf
+
+$ apt list | grep zram
+udisks2-zram/stable 2.9.2-2+deb11u1 arm64
+udisks2-zram/stable 2.9.2-2+deb11u1 armhf
+zram-tools/stable,stable 0.3.3.1-1 all
 ```
 ```
 $ python3 --version
@@ -239,6 +258,5 @@ widgetsnbextension            4.0.7
 wrapt                         1.14.1
 zipp                          3.15.0
 zstandard                     0.21.0
-```
 ```
 
